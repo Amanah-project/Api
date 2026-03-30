@@ -4,8 +4,8 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
-use App\Models\Article;
-use App\Http\Resources\ArticleResource;
+use Amanah\Common\Models\Article;
+use Amanah\Common\Http\Resources\ArticleResource;
 
 class ArticleController extends Controller
 {
