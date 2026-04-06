@@ -9,7 +9,6 @@ use Amanah\Common\Http\Resources\ArticleResource;
 
 class ArticleController extends Controller
 {
-
     public function index(Request $request)
     {
         $articles = Article::accepted()
@@ -17,5 +16,10 @@ class ArticleController extends Controller
             ->paginate(10);
 
         return ArticleResource::collection($articles);
+    }
+
+    public function show(Article $article)
+    {
+        return new ArticleResource($article);
     }
 }
