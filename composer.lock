@@ -4,8 +4,38 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c57754c93ae34ac3b9b716a0fd2f2149",
+    "content-hash": "819f52d7bbce57fb1c5a968cec0e131b",
     "packages": [
+        {
+            "name": "amanah/common",
+            "version": "dev-master",
+            "dist": {
+                "type": "path",
+                "url": "../Base",
+                "reference": "bc98cf7522f102472c7404161f2016bf15a99e33"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Amanah\\Common\\Providers\\ApiJsonServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Amanah\\Common\\": [
+                        "src/",
+                        "packages/common/src/"
+                    ]
+                }
+            },
+            "description": "Shared common package for Amanah",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
         {
             "name": "brick/math",
             "version": "0.14.8",
@@ -8030,12 +8060,14 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "amanah/common": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.3"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
